@@ -6,7 +6,7 @@ Note that by default, VapourSynth will *always* process all planes, the opposite
 
 For specific value of chroma, like "64" (u=-64,v=-64), use Expr([clips],['your expression','64']).
 
-Almost any 1- or 2-clip Expr can be converted to a Lut or Lut2 for speed, but the user is responsible for creating the lut. More information coming.
+Almost any 1- or 2-clip Expr can be converted to a Lut or Lut2 for speed, but the user is responsible for creating the lut. In almost all cases Expr is faster, only where the expression is so expensive that it balances the memory access penalty should it be considered.
 
 Native VapourSynth functions do not scale numbers from 8-bit to 16-bit or float for you, so remember to manually scale values depending on the format.
 
