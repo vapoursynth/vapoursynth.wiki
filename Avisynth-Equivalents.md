@@ -16,5 +16,6 @@ mt_lut(clip, expr) | std.Expr(clip, expr)
 mt_lutxy(clip1, clip2, expr) | std.Expr([clip1, clip2], expr)
 mt_makediff(clip1, clip2) | std.MakeDiff(clip1, clip2)
 mt_adddiff(clip1, clip2) | std.MergeDiff(clip1, clip2)
+mt_merge(clip1, clip2, clipMask) | std.MakeDiff(clip1, clip2, clipMask)
 mt_logic(clip1, clip2, "op") | std.Expr([clip1, clip2], ['x y op']) | Expr does not support the rarely-used op 'andn'
 mt_binarize(clip,upper=true) | maxval=2**clip.format.bits_per_sample-1<br/>std.Binarize(clip,v0=maxval,v1=0)
